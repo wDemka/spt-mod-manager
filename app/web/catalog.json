@@ -23,6 +23,60 @@
    "default_on": true
   },
   {
+   "id": 2326,
+   "slug": "project-fika",
+   "name": "Project Fika",
+   "author": "Lacyway",
+   "version": "3.0.0",
+   "bytes": 1634407,
+   "link": "https://sp-mod.com/mod/download/2326/project-fika/3.0.0/33073",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Мультиплеер (Fika)",
+   "note": "Кооп: общий лобби-экран, рейд вдвоём, обмен предметами и прогрессом квестов",
+   "warn": "Набор модов у обоих игроков должен совпадать, иначе рейд может развалиться",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2357,
+   "slug": "project-fika-server",
+   "name": "Project Fika - Server",
+   "author": "Lacyway",
+   "version": "3.0.0",
+   "bytes": 374090,
+   "link": "https://sp-mod.com/mod/download/2357/project-fika-server/3.0.0/33074",
+   "kind": "zip",
+   "parts": [
+    "server"
+   ],
+   "group": "Мультиплеер (Fika)",
+   "note": "Серверная часть Fika — профили, лобби, выдача предметов",
+   "warn": "Должна стоять у обоих: хостит один, но мод нужен в папке каждого",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3122,
+   "slug": "fika-downed-spectator",
+   "name": "Fika Downed Spectator",
+   "author": "Zephyros",
+   "version": "2.0.2",
+   "bytes": 23927,
+   "link": "https://sp-mod.com/mod/download/3122/fika-downed-spectator/2.0.2/33694",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Мультиплеер (Fika)",
+   "note": "Пока ты лёжишь, наблюдаешь за напарником через нативный баннер",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
    "id": 1619,
    "slug": "lots-of-loot-redux",
    "name": "Lots of Loot Redux",
