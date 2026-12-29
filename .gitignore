@@ -1,0 +1,16 @@
+# __pycache__ / build artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+
+# то, что приложение создаёт рядом с exe
+spt-manager/
+
+# чужой пресет SVM из закрытой раздачи — кладётся локально, если нужен
+app/web/svm-preset.json
+
+# временные закачки
+*.part
+*.tmp

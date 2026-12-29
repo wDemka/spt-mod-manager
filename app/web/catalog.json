@@ -1,0 +1,1860 @@
+{
+ "spt_version": "5.0.1",
+ "list_name": "5.0.x MegaPack",
+ "list_url": "https://sp-mod.com/list/136288/50x-megapack",
+ "updated": "2026-12-29",
+ "mods": [
+  {
+   "id": 236,
+   "slug": "server-value-modifier-svm",
+   "name": "Server Value Modifier [SVM]",
+   "author": "GhostFenixx",
+   "version": "2.3.0",
+   "bytes": 5818293,
+   "link": "https://sp-mod.com/mod/download/236/server-value-modifier-svm/2.3.0/33693",
+   "kind": "zip",
+   "parts": [
+    "server"
+   ],
+   "group": "Ядро и библиотеки",
+   "note": "Баланс игры: лут, деньги, фли, страховка",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1619,
+   "slug": "lots-of-loot-redux",
+   "name": "Lots of Loot Redux",
+   "author": "ArchangelWTF",
+   "version": "5.0.0",
+   "bytes": 126286,
+   "link": "https://sp-mod.com/mod/download/1619/lots-of-loot-redux/5.0.0/33072",
+   "kind": "zip",
+   "parts": [
+    "server"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 902,
+   "slug": "bigbrain",
+   "name": "BigBrain",
+   "author": "DrakiaXYZ",
+   "version": "2.0.0",
+   "bytes": 18301,
+   "link": "https://sp-mod.com/mod/download/902/bigbrain/2.0.0/33212",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Ядро и библиотеки",
+   "note": "Библиотека ИИ, нужна многим модам",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3083,
+   "slug": "hjs-mod-source",
+   "name": "Hj&#039;s Mod Source",
+   "author": "Hj",
+   "version": "2.0.0",
+   "bytes": 47435,
+   "link": "https://sp-mod.com/mod/download/3083/hjs-mod-source/2.0.0/33039",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Ядро и библиотеки",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1343,
+   "slug": "skipper",
+   "name": "Skipper",
+   "author": "Terkoiz",
+   "version": "1.1.6",
+   "bytes": 5549,
+   "link": "https://sp-mod.com/mod/download/1343/skipper/1.1.6/33017",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Квесты и HUD",
+   "note": "Пропуск любых квестов",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1594,
+   "slug": "apbs-acids-progressive-bot-system",
+   "name": "APBS - Acid&#039;s Progressive Bot System",
+   "author": "acidphantasm",
+   "version": "3.0.0",
+   "bytes": 15835544,
+   "link": "https://sp-mod.com/mod/download/1594/apbs-acids-progressive-bot-system/3.0.0/33762",
+   "kind": "7z",
+   "parts": [
+    "server"
+   ],
+   "group": "Боты и мир",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3095,
+   "slug": "integrated-configuration-manager",
+   "name": "Integrated Configuration Manager",
+   "author": "Sage",
+   "version": "2.0.0",
+   "bytes": 53298,
+   "link": "https://sp-mod.com/mod/download/3095/integrated-configuration-manager/2.0.0/33018",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Ядро и библиотеки",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3672,
+   "slug": "sages-tutorial-tweaks",
+   "name": "Sage&#039;s Tutorial Tweaks",
+   "author": "Sage",
+   "version": "1.0.0",
+   "bytes": 21052,
+   "link": "https://sp-mod.com/mod/download/3672/sages-tutorial-tweaks/1.0.0/33176",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Ядро и библиотеки",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1349,
+   "slug": "loot-radius",
+   "name": "Loot Radius",
+   "author": "DrakiaXYZ",
+   "version": "1.6.0",
+   "bytes": 11237,
+   "link": "https://sp-mod.com/mod/download/1349/loot-radius/1.6.0/33741",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Графика и производительность",
+   "note": "Конфликт с Healthy Inventory — выбери одно",
+   "warn": "Несовместим с Healthy Inventory",
+   "available": true,
+   "default_on": false
+  },
+  {
+   "id": 1089,
+   "slug": "kaeno-traderscrolling",
+   "name": "Kaeno-TraderScrolling",
+   "author": "CWX",
+   "version": "4.2.0",
+   "bytes": 4791,
+   "link": "https://sp-mod.com/mod/download/1089/kaeno-traderscrolling/4.2.0/33732",
+   "kind": "7z",
+   "parts": [
+    "client"
+   ],
+   "group": "Фли и трейдеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2422,
+   "slug": "foldables",
+   "name": "Foldables",
+   "author": "ozen",
+   "version": "2.0.1",
+   "bytes": 110126,
+   "link": "https://sp-mod.com/mod/download/2422/foldables/2.0.1/34060",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 933,
+   "slug": "use-loose-loot",
+   "name": "Use Loose Loot",
+   "author": "gaylatea",
+   "version": "1.7.0",
+   "bytes": 3436,
+   "link": "https://sp-mod.com/mod/download/933/use-loose-loot/1.7.0/33554",
+   "kind": "7z",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1431,
+   "slug": "dynamic-maps",
+   "name": "Dynamic Maps",
+   "author": "mpstark",
+   "version": "1.4.1",
+   "bytes": 1344531,
+   "link": "https://sp-mod.com/mod/download/1431/dynamic-maps/1.4.1/33326",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Квесты и HUD",
+   "note": "Мини-карта с маркерами выходов и квестов",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 592,
+   "slug": "amandss-graphics",
+   "name": "Amands&#039;s Graphics",
+   "author": "Amands2Mello",
+   "version": "2.0.0",
+   "bytes": 38814,
+   "link": "https://sp-mod.com/mod/download/592/amandss-graphics/2.0.0/33419",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Графика и производительность",
+   "note": "Заметно красивее картинка",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2521,
+   "slug": "amands-sense-updated",
+   "name": "Amands&#039; Sense - Updated",
+   "author": "DrakiaXYZ",
+   "version": "3.2.0",
+   "bytes": 218966,
+   "link": "https://sp-mod.com/mod/download/2521/amands-sense-updated/3.2.0/33576",
+   "kind": "7z",
+   "parts": [
+    "client"
+   ],
+   "group": "Графика и производительность",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3054,
+   "slug": "quest-codex",
+   "name": "Quest Codex",
+   "author": "Viper-9",
+   "version": "2.0.1",
+   "bytes": 3072149,
+   "link": "https://sp-mod.com/mod/download/3054/quest-codex/2.0.1/34012",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1860,
+   "slug": "classic-movement",
+   "name": "Classic Movement",
+   "author": "Boogle",
+   "version": "2.0.0",
+   "bytes": 22241,
+   "link": "https://sp-mod.com/mod/download/1860/classic-movement/2.0.0/33537",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Графика и производительность",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2101,
+   "slug": "spt-leaderboard",
+   "name": "SPT Leaderboard",
+   "author": "harmony",
+   "version": "5.2.2",
+   "bytes": 351054,
+   "link": "https://sp-mod.com/mod/download/2101/spt-leaderboard/5.2.2/33980",
+   "kind": "7z",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Квесты и HUD",
+   "note": "Глобальный рейтинг; не работает с Menu Bypass",
+   "warn": "Не работает, если стоит Menu Bypass",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3634,
+   "slug": "menu-bypass",
+   "name": "Menu Bypass",
+   "author": "MyButtHasARash",
+   "version": "1.0.2",
+   "bytes": 7891,
+   "link": "https://sp-mod.com/mod/download/3634/menu-bypass/1.0.2/33363",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Квесты и HUD",
+   "note": "Убирает выбор режима при старте (ломает SPT Leaderboard)",
+   "warn": "Не даст работать SPT Leaderboard",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1884,
+   "slug": "continuous-healing",
+   "name": "Continuous Healing",
+   "author": "Lacyway",
+   "version": "2.0.0",
+   "bytes": 6548,
+   "link": "https://sp-mod.com/mod/download/1884/continuous-healing/2.0.0/33395",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3593,
+   "slug": "lightweight-quest-checkmarks",
+   "name": "Lightweight Quest Checkmarks",
+   "author": ".xpire",
+   "version": "2.0.0",
+   "bytes": 54182,
+   "link": "https://sp-mod.com/mod/download/3593/lightweight-quest-checkmarks/2.0.0/33083",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3177,
+   "slug": "better-flea",
+   "name": "Better Flea",
+   "author": "Fums",
+   "version": "3.0.1",
+   "bytes": 1308582,
+   "link": "https://sp-mod.com/mod/download/3177/better-flea/3.0.1/33321",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Фли и трейдеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2398,
+   "slug": "multiply-weight-limits",
+   "name": "Multiply Weight Limits",
+   "author": "Daedalus",
+   "version": "2.0.0",
+   "bytes": 6303,
+   "link": "https://sp-mod.com/mod/download/2398/multiply-weight-limits/2.0.0/33181",
+   "kind": "zip",
+   "parts": [
+    "server"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1298,
+   "slug": "handsarenotbusy",
+   "name": "HandsAreNotBusy",
+   "author": "Lacyway",
+   "version": "2.0.0",
+   "bytes": 5781,
+   "link": "https://sp-mod.com/mod/download/1298/handsarenotbusy/2.0.0/33223",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1657,
+   "slug": "mergeconsumables",
+   "name": "MergeConsumables",
+   "author": "Lacyway",
+   "version": "2.0.0",
+   "bytes": 21182,
+   "link": "https://sp-mod.com/mod/download/1657/mergeconsumables/2.0.0/33224",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1760,
+   "slug": "audio-accessibility-indicators",
+   "name": "Audio Accessibility Indicators",
+   "author": "acidphantasm",
+   "version": "3.0.0",
+   "bytes": 83998,
+   "link": "https://sp-mod.com/mod/download/1760/audio-accessibility-indicators/3.0.0/33064",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Графика и производительность",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2021,
+   "slug": "item-valuation",
+   "name": "Item Valuation",
+   "author": "acidphantasm",
+   "version": "3.0.0",
+   "bytes": 26213,
+   "link": "https://sp-mod.com/mod/download/2021/item-valuation/3.0.0/33195",
+   "kind": "7z",
+   "parts": [
+    "server"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1853,
+   "slug": "stattrack",
+   "name": "StatTrack",
+   "author": "acidphantasm",
+   "version": "3.0.0",
+   "bytes": 28722,
+   "link": "https://sp-mod.com/mod/download/1853/stattrack/3.0.0/33204",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1358,
+   "slug": "brightlasers",
+   "name": "BrightLasers",
+   "author": "acidphantasm",
+   "version": "4.0.0",
+   "bytes": 8770,
+   "link": "https://sp-mod.com/mod/download/1358/brightlasers/4.0.0/33186",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Графика и производительность",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3666,
+   "slug": "bosses-have-tarcoins",
+   "name": "Bosses Have TarCoins",
+   "author": "acidphantasm",
+   "version": "1.0.1",
+   "bytes": 16600,
+   "link": "https://sp-mod.com/mod/download/3666/bosses-have-tarcoins/1.0.1/33180",
+   "kind": "7z",
+   "parts": [
+    "server"
+   ],
+   "group": "Боты и мир",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1539,
+   "slug": "bosses-have-lega-medals",
+   "name": "Bosses Have Lega Medals",
+   "author": "acidphantasm",
+   "version": "3.0.0",
+   "bytes": 12767,
+   "link": "https://sp-mod.com/mod/download/1539/bosses-have-lega-medals/3.0.0/33070",
+   "kind": "7z",
+   "parts": [
+    "server"
+   ],
+   "group": "Боты и мир",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2523,
+   "slug": "bosses-have-gp-coins",
+   "name": "Bosses Have Gp Coins",
+   "author": "acidphantasm",
+   "version": "2.0.0",
+   "bytes": 12956,
+   "link": "https://sp-mod.com/mod/download/2523/bosses-have-gp-coins/2.0.0/33069",
+   "kind": "7z",
+   "parts": [
+    "server"
+   ],
+   "group": "Боты и мир",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2049,
+   "slug": "add-secret-exfil-notes-to-caches",
+   "name": "Add Secret Exfil Notes to Caches",
+   "author": "acidphantasm",
+   "version": "3.0.0",
+   "bytes": 16099,
+   "link": "https://sp-mod.com/mod/download/2049/add-secret-exfil-notes-to-caches/3.0.0/33066",
+   "kind": "7z",
+   "parts": [
+    "server"
+   ],
+   "group": "Боты и мир",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3147,
+   "slug": "under-fire-adrenaline",
+   "name": "Under Fire - Adrenaline",
+   "author": "harmony",
+   "version": "2.0.0",
+   "bytes": 7983,
+   "link": "https://sp-mod.com/mod/download/3147/under-fire-adrenaline/2.0.0/33095",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3007,
+   "slug": "breakout-outlines",
+   "name": "Breakout Outlines",
+   "author": "harmony",
+   "version": "2.0.2",
+   "bytes": 44911,
+   "link": "https://sp-mod.com/mod/download/3007/breakout-outlines/2.0.2/33987",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2550,
+   "slug": "bring-back-concussion",
+   "name": "Bring Back Concussion",
+   "author": "harmony",
+   "version": "2.0.1",
+   "bytes": 145197,
+   "link": "https://sp-mod.com/mod/download/2550/bring-back-concussion/2.0.1/33365",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3123,
+   "slug": "effects-manager-framework",
+   "name": "Effects Manager Framework",
+   "author": "harmony",
+   "version": "2.0.1",
+   "bytes": 51288,
+   "link": "https://sp-mod.com/mod/download/3123/effects-manager-framework/2.0.1/33787",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Ядро и библиотеки",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1873,
+   "slug": "bot-callsigns-reloaded",
+   "name": "Bot Callsigns - Reloaded",
+   "author": "harmony",
+   "version": "3.0.0",
+   "bytes": 22105,
+   "link": "https://sp-mod.com/mod/download/1873/bot-callsigns-reloaded/3.0.0/33101",
+   "kind": "7z",
+   "parts": [
+    "server"
+   ],
+   "group": "Боты и мир",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2310,
+   "slug": "wtt-commonlib",
+   "name": "WTT - CommonLib",
+   "author": "GrooveypenguinX",
+   "version": "4.0.0",
+   "bytes": 228654,
+   "link": "https://sp-mod.com/mod/download/2310/wtt-commonlib/4.0.0/33110",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Ядро и библиотеки",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2613,
+   "slug": "brighter-interiors",
+   "name": "Brighter Interiors",
+   "author": "7Bpencil",
+   "version": "1.1.2",
+   "bytes": 3624,
+   "link": "https://sp-mod.com/mod/download/2613/brighter-interiors/1.1.2/32993",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Графика и производительность",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3234,
+   "slug": "plate-durability",
+   "name": "Plate Durability",
+   "author": "MyButtHasARash",
+   "version": "2.0.0",
+   "bytes": 27442,
+   "link": "https://sp-mod.com/mod/download/3234/plate-durability/2.0.0/33057",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3103,
+   "slug": "cabinet-looter",
+   "name": "Cabinet Looter",
+   "author": "MyButtHasARash",
+   "version": "2.0.0",
+   "bytes": 26789,
+   "link": "https://sp-mod.com/mod/download/3103/cabinet-looter/2.0.0/33052",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3601,
+   "slug": "jacket-looter",
+   "name": "Jacket Looter",
+   "author": "MyButtHasARash",
+   "version": "2.0.0",
+   "bytes": 25891,
+   "link": "https://sp-mod.com/mod/download/3601/jacket-looter/2.0.0/33059",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3346,
+   "slug": "healthy-inventory",
+   "name": "Healthy Inventory",
+   "author": "MyButtHasARash",
+   "version": "2.1.1",
+   "bytes": 25102,
+   "link": "https://sp-mod.com/mod/download/3346/healthy-inventory/2.1.1/33055",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "Удобный экран здоровья PMC",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3131,
+   "slug": "name-plate",
+   "name": "Name Plate",
+   "author": "MyButtHasARash",
+   "version": "2.0.1",
+   "bytes": 3675175,
+   "link": "https://sp-mod.com/mod/download/3131/name-plate/2.0.1/33440",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3241,
+   "slug": "forecaster",
+   "name": "Forecaster",
+   "author": "MyButtHasARash",
+   "version": "2.0.0",
+   "bytes": 19249060,
+   "link": "https://sp-mod.com/mod/download/3241/forecaster/2.0.0/33056",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1248,
+   "slug": "keys-in-loot-kil",
+   "name": "Keys In Loot (KIL)",
+   "author": "MusicManiac",
+   "version": "3.1.0",
+   "bytes": 212818,
+   "link": "https://sp-mod.com/mod/download/1248/keys-in-loot-kil/3.1.0/33184",
+   "kind": "zip",
+   "parts": [
+    "server"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3134,
+   "slug": "keymaster",
+   "name": "Keymaster",
+   "author": "LennoxP90",
+   "version": "2.1.0",
+   "bytes": 6925984,
+   "link": "https://sp-mod.com/mod/download/3134/keymaster/2.1.0/34014",
+   "kind": "7z",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 865,
+   "slug": "gilded-key-storage",
+   "name": "Gilded Key Storage",
+   "author": "Jehree",
+   "version": "2.2.0",
+   "bytes": 6815335,
+   "link": "https://sp-mod.com/mod/download/865/gilded-key-storage/2.2.0/33552",
+   "kind": "7z",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3006,
+   "slug": "munitions-expert-reloaded",
+   "name": "Munitions Expert - Reloaded",
+   "author": "Liquidwarp",
+   "version": "4.1.0",
+   "bytes": 19047,
+   "link": "https://sp-mod.com/mod/download/3006/munitions-expert-reloaded/4.1.0/33901",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3106,
+   "slug": "armor-expert",
+   "name": "Armor Expert",
+   "author": "Liquidwarp",
+   "version": "4.0.2",
+   "bytes": 16170,
+   "link": "https://sp-mod.com/mod/download/3106/armor-expert/4.0.2/33902",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3228,
+   "slug": "price-index",
+   "name": "Price Index",
+   "author": "Fums",
+   "version": "1.4.0",
+   "bytes": 52970,
+   "link": "https://sp-mod.com/mod/download/3228/price-index/1.4.0/33102",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3323,
+   "slug": "even-more-bot-names",
+   "name": "EVEN MORE Bot Names",
+   "author": "Fums",
+   "version": "1.1.0",
+   "bytes": 2916108,
+   "link": "https://sp-mod.com/mod/download/3323/even-more-bot-names/1.1.0/33105",
+   "kind": "zip",
+   "parts": [
+    "server"
+   ],
+   "group": "Боты и мир",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3227,
+   "slug": "flogger",
+   "name": "Flogger",
+   "author": "Fums",
+   "version": "1.2.2",
+   "bytes": 45551,
+   "link": "https://sp-mod.com/mod/download/3227/flogger/1.2.2/33859",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Фли и трейдеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2125,
+   "slug": "dehazardifier-updated-by-tetris",
+   "name": "DeHazardifier - Updated by Tetris",
+   "author": "Tetris",
+   "version": "2.0.0",
+   "bytes": 6222,
+   "link": "https://sp-mod.com/mod/download/2125/dehazardifier-updated-by-tetris/2.0.0/33120",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2978,
+   "slug": "unlockallbackgrounds",
+   "name": "UnlockAllBackgrounds",
+   "author": "MyButtHasARash",
+   "version": "2.0.0",
+   "bytes": 5796,
+   "link": "https://sp-mod.com/mod/download/2978/unlockallbackgrounds/2.0.0/33124",
+   "kind": "zip",
+   "parts": [
+    "server"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2221,
+   "slug": "ball-better-ammo-loading-list",
+   "name": "BALL - Better Ammo Loading List",
+   "author": "Katrin0522",
+   "version": "1.2.0",
+   "bytes": 8078,
+   "link": "https://sp-mod.com/mod/download/2221/ball-better-ammo-loading-list/1.2.0/33156",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2207,
+   "slug": "fast-sell-in-flea",
+   "name": "Fast Sell In Flea",
+   "author": "Katrin0522",
+   "version": "1.4.0",
+   "bytes": 14041,
+   "link": "https://sp-mod.com/mod/download/2207/fast-sell-in-flea/1.4.0/33154",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Фли и трейдеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2386,
+   "slug": "use-items-anywhere",
+   "name": "Use Items Anywhere",
+   "author": "Cj",
+   "version": "3.0.2",
+   "bytes": 1222533,
+   "link": "https://sp-mod.com/mod/download/2386/use-items-anywhere/3.0.2/33896",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2088,
+   "slug": "gekos-better-progression",
+   "name": "Geko&#039;s Better Progression",
+   "author": "DrunkGeko",
+   "version": "3.1.1",
+   "bytes": 699055,
+   "link": "https://sp-mod.com/mod/download/2088/gekos-better-progression/3.1.1/33551",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Прогрессия",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1706,
+   "slug": "health-per-level",
+   "name": "Health Per Level",
+   "author": "fryciarz7",
+   "version": "2.3.0",
+   "bytes": 37889,
+   "link": "https://sp-mod.com/mod/download/1706/health-per-level/2.3.0/33226",
+   "kind": "zip",
+   "parts": [
+    "server"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3258,
+   "slug": "better-cursors",
+   "name": "Better Cursors",
+   "author": "Fums",
+   "version": "1.0.0",
+   "bytes": 781458,
+   "link": "https://sp-mod.com/mod/download/3258/better-cursors/1.0.0/33294",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3303,
+   "slug": "generator-off-on-exit",
+   "name": "Generator off on exit",
+   "author": "dmnv",
+   "version": "2.0.0",
+   "bytes": 8805,
+   "link": "https://sp-mod.com/mod/download/3303/generator-off-on-exit/2.0.0/33306",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1300,
+   "slug": "modding-stats-helper-by-wara",
+   "name": "Modding Stats Helper - by wara",
+   "author": "wara",
+   "version": "2.0.0",
+   "bytes": 11155,
+   "link": "https://sp-mod.com/mod/download/1300/modding-stats-helper-by-wara/2.0.0/33313",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3640,
+   "slug": "dynamic-backpacks",
+   "name": "Dynamic Backpacks",
+   "author": "MyButtHasARash",
+   "version": "2.0.0",
+   "bytes": 65346,
+   "link": "https://sp-mod.com/mod/download/3640/dynamic-backpacks/2.0.0/33319",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3695,
+   "slug": "raid-overlay",
+   "name": "Raid Overlay",
+   "author": "Merkaba-Nine",
+   "version": "1.0.1",
+   "bytes": 40824,
+   "link": "https://sp-mod.com/mod/download/3695/raid-overlay/1.0.1/33330",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3021,
+   "slug": "roubles-equivalent-for-dollars-and-euros",
+   "name": "Roubles Equivalent for Dollars and Euros",
+   "author": "sirhroflstomp",
+   "version": "2.0.0",
+   "bytes": 7796,
+   "link": "https://sp-mod.com/mod/download/3021/roubles-equivalent-for-dollars-and-euros/2.0.0/33459",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Фли и трейдеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2553,
+   "slug": "chamber-ammo-info",
+   "name": "Chamber Ammo Info",
+   "author": "Tosox",
+   "version": "1.2.0",
+   "bytes": 21253,
+   "link": "https://sp-mod.com/mod/download/2553/chamber-ammo-info/1.2.0/33487",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2643,
+   "slug": "magazine-check-interrupt",
+   "name": "Magazine Check Interrupt",
+   "author": "ozen",
+   "version": "2.0.0",
+   "bytes": 56049,
+   "link": "https://sp-mod.com/mod/download/2643/magazine-check-interrupt/2.0.0/33498",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2344,
+   "slug": "dynamic-item-weights",
+   "name": "Dynamic Item Weights",
+   "author": "Tosox",
+   "version": "1.3.0",
+   "bytes": 25703,
+   "link": "https://sp-mod.com/mod/download/2344/dynamic-item-weights/1.3.0/33505",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 820,
+   "slug": "door-randomizer",
+   "name": "Door Randomizer",
+   "author": "DrakiaXYZ",
+   "version": "1.9.0",
+   "bytes": 5762,
+   "link": "https://sp-mod.com/mod/download/820/door-randomizer/1.9.0/33533",
+   "kind": "7z",
+   "parts": [
+    "client"
+   ],
+   "group": "Боты и мир",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 934,
+   "slug": "search-open-containers",
+   "name": "Search Open Containers",
+   "author": "DrakiaXYZ",
+   "version": "1.6.0",
+   "bytes": 3662,
+   "link": "https://sp-mod.com/mod/download/934/search-open-containers/1.6.0/33556",
+   "kind": "7z",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3657,
+   "slug": "ui-cleanup",
+   "name": "UI Cleanup",
+   "author": "desze",
+   "version": "1.1.1",
+   "bytes": 21275,
+   "link": "https://sp-mod.com/mod/download/3657/ui-cleanup/1.1.1/33585",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1387,
+   "slug": "simple-crosshair",
+   "name": "Simple Crosshair",
+   "author": "mpstark",
+   "version": "1.5.0",
+   "bytes": 22046,
+   "link": "https://sp-mod.com/mod/download/1387/simple-crosshair/1.5.0/33579",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2394,
+   "slug": "instant-insurance",
+   "name": "Instant Insurance",
+   "author": "ozen",
+   "version": "1.1.3",
+   "bytes": 51220,
+   "link": "https://sp-mod.com/mod/download/2394/instant-insurance/1.1.3/33592",
+   "kind": "zip",
+   "parts": [
+    "server"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1341,
+   "slug": "quick-move-to-containers",
+   "name": "Quick Move To Containers",
+   "author": "DrakiaXYZ",
+   "version": "1.6.0",
+   "bytes": 6420,
+   "link": "https://sp-mod.com/mod/download/1341/quick-move-to-containers/1.6.0/33568",
+   "kind": "7z",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 824,
+   "slug": "task-list-fixes",
+   "name": "Task List Fixes",
+   "author": "DrakiaXYZ",
+   "version": "1.9.0",
+   "bytes": 8222,
+   "link": "https://sp-mod.com/mod/download/824/task-list-fixes/1.9.0/33712",
+   "kind": "7z",
+   "parts": [
+    "client"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1140,
+   "slug": "quest-tracker",
+   "name": "Quest Tracker",
+   "author": "DrakiaXYZ",
+   "version": "1.8.0",
+   "bytes": 26466,
+   "link": "https://sp-mod.com/mod/download/1140/quest-tracker/1.8.0/33719",
+   "kind": "7z",
+   "parts": [
+    "client"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2383,
+   "slug": "skills-extended",
+   "name": "Skills Extended",
+   "author": "Cj",
+   "version": "4.0.0",
+   "bytes": 114770561,
+   "link": "https://sp-mod.com/mod/download/2383/skills-extended/4.0.0/33891",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Прогрессия",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2173,
+   "slug": "vram-cleaner",
+   "name": "VRAM Cleaner",
+   "author": "matsix",
+   "version": "2.0.0",
+   "bytes": 15264,
+   "link": "https://sp-mod.com/mod/download/2173/vram-cleaner/2.0.0/33878",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Графика и производительность",
+   "note": "Чистит видеопамять, меньше статтеров",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2801,
+   "slug": "fsr4-bridge",
+   "name": "FSR4 Bridge",
+   "author": "matsix",
+   "version": "2.0.0",
+   "bytes": 49698247,
+   "link": "https://sp-mod.com/mod/download/2801/fsr4-bridge/2.0.0/33875",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Графика и производительность",
+   "note": "Только видеокарты AMD с FSR4",
+   "warn": "Нужна AMD-карта с FSR4",
+   "available": true,
+   "default_on": false
+  },
+  {
+   "id": 3046,
+   "slug": "low-ammo-cue",
+   "name": "Low Ammo Cue",
+   "author": "maschine",
+   "version": "2.0.0",
+   "bytes": 29972,
+   "link": "https://sp-mod.com/mod/download/3046/low-ammo-cue/2.0.0/33804",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3099,
+   "slug": "reflectsix",
+   "name": "ReflectSix",
+   "author": "matsix",
+   "version": "2.0.0",
+   "bytes": 417167,
+   "link": "https://sp-mod.com/mod/download/3099/reflectsix/2.0.0/33882",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Графика и производительность",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3100,
+   "slug": "pomsix",
+   "name": "POMSix",
+   "author": "matsix",
+   "version": "2.0.0",
+   "bytes": 17067079,
+   "link": "https://sp-mod.com/mod/download/3100/pomsix/2.0.0/33881",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Графика и производительность",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2569,
+   "slug": "aosix",
+   "name": "AOSix",
+   "author": "matsix",
+   "version": "3.0.0",
+   "bytes": 48779,
+   "link": "https://sp-mod.com/mod/download/2569/aosix/3.0.0/33879",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Графика и производительность",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3149,
+   "slug": "usable-crafting",
+   "name": "Usable Crafting",
+   "author": "DeadLauncher",
+   "version": "1.4.1",
+   "bytes": 33813,
+   "link": "https://sp-mod.com/mod/download/3149/usable-crafting/1.4.1/33971",
+   "kind": "7z",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Прогрессия",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1342,
+   "slug": "ui-fixes",
+   "name": "UI Fixes",
+   "author": "Tyfon",
+   "version": "7.0.1",
+   "bytes": 159789,
+   "link": "https://sp-mod.com/mod/download/1342/ui-fixes/7.0.1/34073",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Ядро и библиотеки",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1745,
+   "slug": "discarder",
+   "name": "Discarder",
+   "author": "Tyfon",
+   "version": "6.0.0",
+   "bytes": 6152,
+   "link": "https://sp-mod.com/mod/download/1745/discarder/6.0.0/34047",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Прогрессия",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 1950,
+   "slug": "weapon-customizer",
+   "name": "Weapon Customizer",
+   "author": "Tyfon",
+   "version": "5.0.1",
+   "bytes": 34686,
+   "link": "https://sp-mod.com/mod/download/1950/weapon-customizer/5.0.1/34069",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Лечение и боевка",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3520,
+   "slug": "sharper-item-icons",
+   "name": "Sharper Item Icons",
+   "author": "ahav4ik",
+   "version": "4.0.6",
+   "bytes": 53474,
+   "link": "https://sp-mod.com/mod/download/3520/sharper-item-icons/4.0.6/34049",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Лут и контейнеры",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 2471,
+   "slug": "check-mods",
+   "name": "Check Mods",
+   "author": "Refringe",
+   "version": "1.4.1",
+   "bytes": 1575495,
+   "link": "https://sp-mod.com/mod/download/2471/check-mods/1.4.1/34042",
+   "kind": "zip",
+   "parts": [
+    "client",
+    "server"
+   ],
+   "group": "Ядро и библиотеки",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3158,
+   "slug": "briefing",
+   "name": "Briefing",
+   "author": "Viper-9",
+   "version": "2.0.0",
+   "bytes": 354062,
+   "link": "https://sp-mod.com/mod/download/3158/briefing/2.0.0/34013",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3561,
+   "slug": "loadout-check",
+   "name": "Loadout Check",
+   "author": "20fpsguy",
+   "version": "2.1.1",
+   "bytes": 13688,
+   "link": "https://sp-mod.com/mod/download/3561/loadout-check/2.1.1/34066",
+   "kind": "zip",
+   "parts": [
+    "client"
+   ],
+   "group": "Квесты и HUD",
+   "note": "",
+   "warn": "",
+   "available": true,
+   "default_on": true
+  },
+  {
+   "id": 3667,
+   "slug": "better-loot-tables",
+   "name": "Better Loot Tables",
+   "author": "Fums",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 1274,
+   "slug": "healing-autocancel",
+   "name": "Healing Autocancel",
+   "author": "IhanaMies",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 2700,
+   "slug": "knife-sprint",
+   "name": "knife sprint",
+   "author": "20fpsguy",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 2930,
+   "slug": "ecoti-enhanced-clip-on-thermal-imager",
+   "name": "ECOTI - Enhanced Clip-On Thermal Imager",
+   "author": "LennoxP90",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 3302,
+   "slug": "tactical-comfort",
+   "name": "Tactical Comfort",
+   "author": "DeadW0Lf",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 2776,
+   "slug": "parmesan-partizan-rework",
+   "name": "Parmesan - Partizan Rework",
+   "author": "20fpsguy",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 179,
+   "slug": "balanced-meds",
+   "name": "BALANCED MEDS",
+   "author": "DeadW0Lf",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 2894,
+   "slug": "task-list-locations",
+   "name": "Task List Locations",
+   "author": "notgarry",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 3598,
+   "slug": "non-expiring-trader-rewards",
+   "name": "Non Expiring Trader Rewards",
+   "author": "notgarry",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 3560,
+   "slug": "leave-containers-open",
+   "name": "Leave Containers Open",
+   "author": "Sakuraba_mio",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 2543,
+   "slug": "bossnotifier",
+   "name": "BossNotifier",
+   "author": "Dr3vik",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 3118,
+   "slug": "shrapnelfix",
+   "name": "ShrapnelFix",
+   "author": "Euphoria",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  },
+  {
+   "id": 3029,
+   "slug": "impactcue-ui-mod",
+   "name": "ImpactCue-UI-MOD",
+   "author": "dizzlowg",
+   "group": "Нет под 5.0.1",
+   "available": false,
+   "default_on": false,
+   "reason": "Нет сборки под SPT 5.0.1 — автор ещё не обновил",
+   "bytes": 0,
+   "parts": []
+  }
+ ]
+}
