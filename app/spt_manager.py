@@ -7,12 +7,14 @@ import subprocess
 import sys
 import threading
 import time
+import traceback
 import webbrowser
 import zipfile
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 APP = 'SPT Mod Manager'
 TARGET = '5.0.1'
+BASE_PORT = 8734
 INSTALLABLE = ('BepInEx', 'SPT_Runtime', 'SPT_Data', 'dotnet', 'user')
 KEEP = {'BepInEx', r'BepInEx\plugins', r'BepInEx\core', 'SPT_Runtime', r'SPT_Runtime\user',
         r'SPT_Runtime\user\mods', 'SPT_Data', 'dotnet'}
@@ -27,6 +29,21 @@ def log(msg):
         JOB['log'] = (JOB['log'] + [line])[-400:]
     try:
         print(line, flush=True)
+    except Exception:
+        pass
+    try:
+        with open(os.path.join(HOME, 'app.log'), 'a', encoding='utf-8') as f:
+            f.write(line + '\n')
+    except OSError:
+        pass
+
+
+def fatal(text):
+    """Окно приложения скрыто, поэтому без этого сбой запуска незаметен."""
+    log('СБОЙ: ' + text.replace('\n', ' | ')[:900])
+    try:
+        import ctypes
+        ctypes.windll.user32.MessageBoxW(0, text[:1800], APP, 0x10)
     except Exception:
         pass
 
@@ -52,13 +69,28 @@ def app_home():
         os.makedirs(d, exist_ok=True)
     for sub in ('cache', 'overrides'):
         os.makedirs(os.path.join(d, sub), exist_ok=True)
+    p = os.path.join(d, 'app.log')
+    try:
+        if os.path.getsize(p) > 400_000:
+            with open(p, 'rb') as f:
+                f.seek(-200_000, os.SEEK_END)
+                tail = f.read()
+            with open(p, 'wb') as f:
+                f.write(tail)
+    except OSError:
+        pass
     return d
 
 
 HOME = app_home()
-CATALOG = json.load(open(bundle('web', 'catalog.json'), encoding='utf-8'))
 CFG = os.path.join(HOME, 'config.json')
 MAN = os.path.join(HOME, 'manifest.json')
+try:
+    CATALOG = json.load(open(bundle('web', 'catalog.json'), encoding='utf-8'))
+except Exception:
+    fatal('Повреждён сам файл .exe — каталог модов внутри не читается.\n'
+          'Скачай SPT-Mod-Manager.zip заново и распакуй перед запуском.')
+    raise
 
 
 def load(path, default):
@@ -421,11 +453,44 @@ class H(BaseHTTPRequestHandler):
 
 
 def free_port():
-    s = socket.socket()
-    s.bind(('127.0.0.1', 0))
-    p = s.getsockname()[1]
-    s.close()
-    return p
+    """Предпочитаю постоянный порт — его можно пересохранить, если браузер не открылся."""
+    for p in [BASE_PORT + i for i in range(8)] + [0]:
+        s = socket.socket()
+        try:
+            s.bind(('127.0.0.1', p))
+            port = s.getsockname()[1]
+        except OSError:
+            s.close()
+            continue
+        s.close()
+        return port
+    return 0
+
+
+def port_alive(p):
+    try:
+        with socket.create_connection(('127.0.0.1', p), 1.5) as s:
+            s.sendall(b'GET /api/state HTTP/1.0\r\n\r\n')
+            head = s.recv(64)
+            return head[9:12] == b'200'
+    except OSError:
+        return False
+
+
+def open_page(url):
+    if '--no-browser' in sys.argv:
+        return
+    try:
+        if webbrowser.open(url):
+            return
+    except Exception:
+        pass
+    try:
+        os.startfile(url)
+        return
+    except OSError:
+        pass
+    fatal('Браузер не открылся. Скопируй адрес в строку адреса:\n\n' + url)
 
 
 def guess_game():
@@ -448,10 +513,20 @@ def guess_game():
 
 
 def main():
-    port = free_port()
+    port = 0
     for a in sys.argv[1:]:
         if a.startswith('--port='):
             port = int(a.split('=', 1)[1])
+    if not port:
+        try:
+            prev = int(open(os.path.join(HOME, 'port.txt'), encoding='ascii').read())
+        except (OSError, ValueError):
+            prev = 0
+        if prev and port_alive(prev):
+            log(f'Одно окно уже открыто на порту {prev}')
+            open_page(f'http://127.0.0.1:{prev}/')
+            return
+        port = free_port()
     cfg = load(CFG, {})
     if not detect(cfg.get('game', ''))['ok']:
         g = guess_game()
@@ -460,11 +535,16 @@ def main():
             save(CFG, cfg)
             log(f'Папка SPT определена: {g}')
     srv = ThreadingHTTPServer(('127.0.0.1', port), H)
+    with open(os.path.join(HOME, 'port.txt'), 'w', encoding='ascii') as f:
+        f.write(str(port))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     url = f'http://127.0.0.1:{port}/'
     log(f'{APP} запущен: {url}')
-    if '--no-browser' not in sys.argv:
-        threading.Timer(0.6, lambda: webbrowser.open(url)).start()
+    for _ in range(20):
+        if port_alive(port):
+            break
+        time.sleep(0.1)
+    open_page(url)
     try:
         while True:
             time.sleep(3600)
@@ -473,4 +553,8 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except Exception:
+        fatal(traceback.format_exc())
+        raise SystemExit(1)
